@@ -37,11 +37,11 @@
 
 <main id="main" class="container">
   <div class="page-head">
-    <span class="eyebrow"><span class="dot"></span><span><span data-metric="citations">2,065</span> citations · h-index <span data-metric="hIndex">21</span> · i10-index <span data-metric="i10">39</span></span></span>
+    <span class="eyebrow"><span class="dot"></span><span><span data-metric="citations">2,076</span> citations · h-index <span data-metric="hIndex">21</span> · i10-index <span data-metric="i10">39</span></span></span>
     <h1 style="margin-top:16px">Publications</h1>
     <p>Journal articles, books, book chapters, patents, strategy papers and popular writing. Citation counts come from
       <a href="https://scholar.google.com/citations?user=1Ws3KygAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
-      (updated <span data-metric="updated">22 November 2026</span>). Use <b>Cite</b> to copy a reference or <b>BibTeX</b> for your reference manager.</p>
+      (updated <span data-metric="updated">25 November 2026</span>). Use <b>Cite</b> to copy a reference or <b>BibTeX</b> for your reference manager.</p>
   </div>
 
   <div class="toolbar">
@@ -147,9 +147,11 @@
     NK.toast("BibTeX file downloaded");
   });
 
+  NK.scholarReady.then(function () {
   render();
   // Scroll to #anchor after dynamic render
   if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) setTimeout(function () { el.scrollIntoView({ block: "center" }); }, 50); }
+  });
 })();
 </script>
 </body>

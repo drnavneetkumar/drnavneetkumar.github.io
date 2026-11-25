@@ -102,7 +102,7 @@
       <div class="portrait">
         <div class="ring" aria-hidden="true"></div>
         <div class="frame"><img src="assets/img/navneet-kumar.jpg" alt="Portrait of Dr. Navneet Kumar" width="700" height="952"></div>
-        <div class="badge"><b><span data-metric="citations">2,065</span>+</b>citations on Scholar</div>
+        <div class="badge"><b><span data-metric="citations">2,076</span>+</b>citations on Scholar</div>
         <div class="badge badge2"><b>h-<span data-metric="hIndex">21</span></b>h-index</div>
       </div>
     </div>
@@ -116,7 +116,7 @@
         <a class="link-arrow" href="https://scholar.google.com/citations?user=1Ws3KygAAAAJ&amp;hl=en" target="_blank" rel="noopener">Live profile on Google Scholar →</a>
       </div>
       <div class="metrics reveal">
-        <div class="metric"><div class="num" data-metric="citations">2,065</div><div class="lbl">Citations</div><div class="sub"><span data-metric="citationsSince2021">1,463</span> since 2021 · Google Scholar</div></div>
+        <div class="metric"><div class="num" data-metric="citations">2,076</div><div class="lbl">Citations</div><div class="sub"><span data-metric="citationsSince2021">1,476</span> since 2021 · Google Scholar</div></div>
         <div class="metric"><div class="num" data-metric="hIndex">21</div><div class="lbl">h-index</div><div class="sub"><span data-metric="hIndexSince2021">20</span> since 2021 · Scopus h-index <span data-metric="scopusH">16</span></div></div>
         <div class="metric"><div class="num" data-metric="i10">39</div><div class="lbl">i10-index</div><div class="sub"><span data-metric="i10Since2021">32</span> since 2021</div></div>
         <div class="metric gold"><div class="num" data-metric="reviews">200+</div><div class="lbl">Verified peer reviews</div><div class="sub">Web of Science reviewer record</div></div>
@@ -135,7 +135,7 @@
           <ul id="type-counts"></ul>
         </div>
       </div>
-      <p class="metrics-note">Citation metrics last updated <span data-metric="updated">22 November 2026</span>. Counts are taken from Google Scholar and the CV; 33 papers are indexed in Web of Science.</p>
+      <p class="metrics-note">Citation metrics last updated <span data-metric="updated">25 November 2026</span>. Counts are taken from Google Scholar and the CV; 33 papers are indexed in Web of Science.</p>
     </div>
   </section>
 
@@ -470,7 +470,7 @@
 <script src="assets/js/data.js"></script>
 <script src="assets/js/main.js"></script>
 <script>
-(function () {
+NK.scholarReady.then(function () {
   var P = window.PUBLICATIONS || [];
   // Selected (most cited) publications
   var sel = P.filter(function (p) { return p.selected; }).sort(function (a, b) { return (b.c || 0) - (a.c || 0); }).slice(0, 8);
@@ -525,7 +525,7 @@
   var names = { journal: "Journal articles", chapter: "Book chapters", book: "Books (authored / edited)", conference: "Conference papers", patent: "Patents granted", report: "Strategy papers & reports", popular: "Popular articles & manuals" };
   var tl = document.getElementById("type-counts");
   order.forEach(function (k) { if (tc[k]) tl.insertAdjacentHTML("beforeend", '<li><a href="publications.html?type=' + k + '">' + names[k] + "</a><b>" + tc[k] + "</b></li>"); });
-})();
+});
 </script>
 </body>
 </html>

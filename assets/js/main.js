@@ -153,6 +153,7 @@
     function step(ts) {
       if (!t0) t0 = ts;
       var k = Math.min(1, (ts - t0) / dur), e = 1 - Math.pow(1 - k, 4);
+      if (el._target !== undefined) target = el._target;
       el.textContent = pre + Math.round(target * e).toLocaleString("en-IN") + suf;
       if (k < 1) requestAnimationFrame(step);
     }
@@ -260,4 +261,73 @@
       }, true);
     }
   });
+})();
+
+/* =========================================================
+   Live Google Scholar numbers from scholar.json
+   (refreshed daily by .github/workflows/update-scholar.yml).
+   data.js stays the fallback when the file can't be loaded,
+   e.g. when index.html is opened straight from disk.
+   ========================================================= */
+(function () {
+  "use strict";
+  function norm(s) { return String(s || "").toLowerCase().replace(/\/navneet k.*$/, "").replace(/…|\.\.\.$/g, "").replace(/[^a-z0-9]/g, ""); }
+  function fmt(v) { return typeof v === "number" ? v.toLocaleString("en-IN") : v; }
+
+  function matchCount(p, papers) {
+    if (p.scholarMatch) {
+      var re = new RegExp(p.scholarMatch, "i"), sum = 0, hit = false;
+      papers.forEach(function (s) { if (re.test(s.title)) { sum += s.citations || 0; hit = true; } });
+      return hit ? sum : null;
+    }
+    var key = norm(p.t), total = 0, found = false;
+    papers.forEach(function (s) {
+      var raw = String(s.title || ""), st = norm(raw), trunc = /…\s*$|\.\.\.\s*$/.test(raw);
+      var ok = st === key ||
+        (st.indexOf(key) === 0 && st.length - key.length <= 3) ||          // "Processing of Cereals 10"
+        (trunc && st.length > 30 && (key.indexOf(st) === 0 || st.indexOf(key) === 0)) || // titles Scholar cut short
+        (key.length > 30 && st.indexOf(key) === 0 && /\/navneet/i.test(raw));
+      if (ok) { total += s.citations || 0; found = true; }
+    });
+    return found ? total : null;
+  }
+
+  function apply(j) {
+    if (!j || typeof j.citations !== "number") return false;
+    var M = window.SCHOLAR_METRICS = window.SCHOLAR_METRICS || {};
+    M.citations = j.citations; M.hIndex = j.h_index; M.i10 = j.i10_index;
+    if (j.recent) { M.citationsSince2021 = j.recent.citations; M.hIndexSince2021 = j.recent.h_index; M.i10Since2021 = j.recent.i10_index; }
+    if (j.history && j.history.length) { var h = {}; j.history.forEach(function (r) { h[r.year] = r.citations; }); M.citationsPerYear = h; }
+    if (j.updated) {
+      var d = new Date(j.updated);
+      if (!isNaN(d)) M.updated = d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+    }
+    var papers = j.papers || [];
+    (window.PUBLICATIONS || []).forEach(function (p) {
+      if (["popular", "report", "patent"].indexOf(p.type) > -1) return;
+      var c = matchCount(p, papers);
+      if (c !== null) p.c = c || undefined;
+    });
+    document.querySelectorAll("[data-metric]").forEach(function (el) {
+      var k = el.getAttribute("data-metric");
+      if (M[k] === undefined) return;
+      if (typeof M[k] === "number") el._target = M[k];   // a count-up already running ends on the new value
+      el.textContent = fmt(M[k]);
+    });
+    return true;
+  }
+
+  var ready = new Promise(function (resolve) {
+    if (location.protocol === "file:" || !window.fetch) return resolve(false);
+    var done = false, finish = function (v) { if (!done) { done = true; resolve(v); } };
+    setTimeout(function () { finish(false); }, 2500);
+    fetch("scholar.json", { cache: "no-cache" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) {
+        var go = function () { finish(apply(j)); };
+        document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", go) : go();
+      })
+      .catch(function () { finish(false); });
+  });
+  if (window.NK) window.NK.scholarReady = ready;
 })();
