@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications — Dr. Navneet Kumar</title>
+  <meta name="description" content="Complete list of publications by Dr. Navneet Kumar (ICAR-NAARM): journal articles, books, book chapters, patents and reports, with citations, DOIs and BibTeX.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <nav class="container nav" aria-label="Main">
+    <a class="brand" href="index.html"><span class="mono">NK</span><span>Navneet Kumar<small>ICAR-NAARM · Hyderabad</small></span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#research">Research</a></li>
+      <li><a href="publications.html" class="active" aria-current="page">Publications</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#honours">Honours</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div style="display:flex;gap:8px">
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+      <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
+</header>
+
+<main id="main" class="container">
+  <div class="page-head">
+    <span class="eyebrow"><span class="dot"></span><span><span data-metric="citations">2,065</span> citations · h-index <span data-metric="hIndex">21</span> · i10-index <span data-metric="i10">39</span></span></span>
+    <h1 style="margin-top:16px">Publications</h1>
+    <p>Journal articles, books, book chapters, patents, strategy papers and popular writing. Citation counts come from
+      <a href="https://scholar.google.com/citations?user=1Ws3KygAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+      (updated <span data-metric="updated">22 November 2026</span>). Use <b>Cite</b> to copy a reference or <b>BibTeX</b> for your reference manager.</p>
+  </div>
+
+  <div class="toolbar">
+    <div class="row">
+      <label class="search"><i class="fa-solid fa-magnifying-glass" style="color:var(--muted)"></i>
+        <input id="q" type="search" placeholder="Search title, co-author, journal, topic (e.g. drying, extrusion, AI)" aria-label="Search publications"></label>
+      <select id="sort" class="select" aria-label="Sort">
+        <option value="year">Newest first</option>
+        <option value="cites">Most cited</option>
+      </select>
+      <button class="btn" id="export" type="button"><i class="fa-solid fa-download"></i> Export BibTeX</button>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter by type"></div>
+  </div>
+
+  <div id="results" aria-live="polite"></div>
+</main>
+
+<button class="to-top" id="to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<footer>
+  <div class="container row">
+    <span>© <span id="year">2026</span> Navneet Kumar · ICAR-NAARM, Hyderabad</span>
+    <span><a href="index.html">Home</a> · <a href="index.html#contact">Contact</a></span>
+  </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+(function () {
+  var P = window.PUBLICATIONS || [];
+  var TYPES = ["all", "journal", "chapter", "book", "conference", "patent", "report", "popular"];
+  var LABEL = { all: "All", journal: "Journal articles", chapter: "Book chapters", book: "Books", conference: "Conference", patent: "Patents", report: "Reports & strategy papers", popular: "Popular articles" };
+  var animCount = 0;
+  var params = new URLSearchParams(location.search);
+  var state = { type: TYPES.indexOf(params.get("type")) > -1 ? params.get("type") : "all", q: params.get("q") || "", sort: "year" };
+
+  var q = document.getElementById("q"), sortSel = document.getElementById("sort"), fwrap = document.getElementById("filters"), out = document.getElementById("results");
+  q.value = state.q;
+
+  TYPES.forEach(function (t) {
+    var n = t === "all" ? P.length : P.filter(function (p) { return p.type === t; }).length;
+    if (!n) return;
+    var b = document.createElement("button");
+    b.type = "button"; b.dataset.type = t;
+    b.innerHTML = LABEL[t] + '<span class="n">' + n + "</span>";
+    b.addEventListener("click", function () { state.type = t; render(); syncUrl(); });
+    fwrap.appendChild(b);
+  });
+
+  function matches(p) {
+    if (state.type !== "all" && p.type !== state.type) return false;
+    if (!state.q) return true;
+    var hay = (p.t + " " + p.a + " " + p.v + " " + (p.y || "") + " " + (p.naas || "")).toLowerCase();
+    return state.q.toLowerCase().split(/\s+/).every(function (w) { return hay.indexOf(w) > -1; });
+  }
+  function current() { return P.filter(matches); }
+
+  function render() {
+    fwrap.querySelectorAll("button").forEach(function (b) { var on = b.dataset.type === state.type; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
+    var list = current();
+    animCount = 0;
+    out.innerHTML = "";
+    if (!list.length) { out.innerHTML = '<div class="empty">No publications match “' + state.q.replace(/</g, "&lt;") + '”.</div>'; return; }
+    if (state.sort === "cites") {
+      list.sort(function (a, b) { return (b.c || 0) - (a.c || 0) || (b.y || 0) - (a.y || 0); });
+      group("Sorted by citations", list);
+    } else {
+      list.sort(function (a, b) { return (b.y || 0) - (a.y || 0); });
+      var groups = {}, keys = [];
+      list.forEach(function (p) { var k = p.y ? String(p.y) : "Patents granted"; if (!groups[k]) { groups[k] = []; keys.push(k); } groups[k].push(p); });
+      keys.forEach(function (k) { group(k, groups[k]); });
+    }
+  }
+  function group(title, items) {
+    var sec = document.createElement("section"); sec.className = "year-group";
+    var cites = items.reduce(function (s, p) { return s + (p.c || 0); }, 0);
+    sec.innerHTML = "<h2>" + title + " <small>" + items.length + " item" + (items.length === 1 ? "" : "s") + (cites ? " · " + cites + " citations" : "") + "</small></h2>";
+    var ul = document.createElement("ul"); ul.className = "pub-list";
+    items.forEach(function (p) {
+      var li = NK.renderPub(p);
+      if (animCount < 14) { li.classList.add("enter"); li.style.setProperty("--d", (animCount * 0.04) + "s"); }
+      animCount++;
+      ul.appendChild(li);
+    });
+    sec.appendChild(ul); out.appendChild(sec);
+  }
+  function syncUrl() {
+    var u = new URL(location.href);
+    state.type === "all" ? u.searchParams.delete("type") : u.searchParams.set("type", state.type);
+    state.q ? u.searchParams.set("q", state.q) : u.searchParams.delete("q");
+    try { history.replaceState(null, "", u); } catch (e) {}
+  }
+
+  var t;
+  q.addEventListener("input", function () { clearTimeout(t); t = setTimeout(function () { state.q = q.value.trim(); render(); syncUrl(); }, 120); });
+  sortSel.addEventListener("change", function () { state.sort = sortSel.value; render(); });
+  document.getElementById("export").addEventListener("click", function () {
+    var text = current().map(NK.bibtex).join("\n\n");
+    var blob = new Blob([text], { type: "application/x-bibtex" });
+    var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "navneet-kumar-publications.bib";
+    document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+    NK.toast("BibTeX file downloaded");
+  });
+
+  render();
+  // Scroll to #anchor after dynamic render
+  if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) setTimeout(function () { el.scrollIntoView({ block: "center" }); }, 50); }
+})();
+</script>
+</body>
+</html>
