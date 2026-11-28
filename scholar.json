@@ -1,12 +1,12 @@
 {
   "source": "https://scholar.google.com/citations?user=1Ws3KygAAAAJ",
-  "updated": "2026-11-25T17:55:24Z",
-  "citations": 2076,
+  "updated": "2026-11-28T20:49:51Z",
+  "citations": 2089,
   "h_index": 21,
   "i10_index": 39,
   "recent": {
     "label": "Since 2021",
-    "citations": 1476,
+    "citations": 1487,
     "h_index": 20,
     "i10_index": 32
   },
@@ -45,11 +45,11 @@
     },
     {
       "year": 2020,
-      "citations": 107
+      "citations": 109
     },
     {
       "year": 2021,
-      "citations": 112
+      "citations": 113
     },
     {
       "year": 2022,
@@ -57,7 +57,7 @@
     },
     {
       "year": 2023,
-      "citations": 164
+      "citations": 166
     },
     {
       "year": 2024,
@@ -65,16 +65,16 @@
     },
     {
       "year": 2025,
-      "citations": 347
+      "citations": 349
     },
     {
       "year": 2026,
-      "citations": 485
+      "citations": 492
     }
   ],
   "papers": [
     {
-      "title": "Mathematical modelling of thin layer hot air drying of carrot pomace",
+      "title": "Mathematical modelling of thin layer hot air drying of carrot pomace/Navneet K., Sarkar BC, Sharma HK",
       "citations": 234,
       "year": 2012
     },
@@ -84,13 +84,13 @@
       "year": 2010
     },
     {
-      "title": "Artificial intelligence in personalized nutrition and food manufacturing: a comprehensive review of methods, applications, and future directions",
-      "citations": 188,
+      "title": "Artificial Intelligence in Personalized Nutrition and Food Manufacturing: A Comprehensive Review of Methods, Applications, and Future Directions",
+      "citations": 189,
       "year": 2025
     },
     {
-      "title": "AI-driven transformation in food manufacturing: a pathway to sustainable efficiency and quality assurance",
-      "citations": 139,
+      "title": "AI-Driven Transformation in Food Manufacturing: A Pathway to Sustainable Efficiency and Quality Assurance",
+      "citations": 140,
       "year": 2025
     },
     {
@@ -99,12 +99,12 @@
       "year": 2014
     },
     {
-      "title": "Utilization of fruit seed-based bioactive compounds for formulating the nutraceuticals and functional food: a review",
+      "title": "Utilization of fruit seed based bioactive compounds for formulating the nutraceuticals and functional food: A Review",
       "citations": 90,
       "year": 2022
     },
     {
-      "title": "Effect of extrusion temperature on the microstructure, textural and functional attributes of carrot pomace based extrudates",
+      "title": "Effect of Extrusion Temperature on the Microstructure, Textural and Functional Attributes of Carrot Pomace‐Based Extrudates",
       "citations": 88,
       "year": 2012
     },
@@ -114,14 +114,14 @@
       "year": 2011
     },
     {
-      "title": "Nutraceutical Values and Processing Techniques of Gourds as Vegetables",
+      "title": "Effect of air velocity on kinetics of thin layer carrot pomace drying",
       "citations": 75,
-      "year": 2026
+      "year": 2011
     },
     {
-      "title": "Effect of air velocity on kinetics of thin layer carrot pomace drying",
-      "citations": 74,
-      "year": 2011
+      "title": "Cucumber (Cucumis Sativus L.)",
+      "citations": 73,
+      "year": 2026
     },
     {
       "title": "Process kinetics on physico-chemical and peroxidase activity for different blanching methods of sweet corn",
@@ -129,7 +129,7 @@
       "year": 2018
     },
     {
-      "title": "Colour kinetics and storage characteristics of carrot, pulse and rice by-product based extrudates",
+      "title": "Colour kinetics and storage characteristics of carrot, pulse and rice by‐product based extrudates",
       "citations": 36,
       "year": 2012
     },
@@ -144,17 +144,17 @@
       "year": 2012
     },
     {
-      "title": "Utilization of carrot pomace",
-      "citations": 28,
-      "year": 2017
-    },
-    {
       "title": "Foaming properties of custard apple pulp and mathematical modelling of foam mat drying",
       "citations": 26,
       "year": 2020
     },
     {
-      "title": "Agro-Processing and Food Engineering: Operational and Application Aspects",
+      "title": "Utilization of carrot pomace",
+      "citations": 26,
+      "year": 2017
+    },
+    {
+      "title": "Agro-Processing and Food Engineering",
       "citations": 24,
       "year": 2022
     },
@@ -169,19 +169,14 @@
       "year": 2022
     },
     {
-      "title": "Effect of frying time and temperature on the functional properties of carrot pomace, pulse powder and rice flour–based extrudates",
-      "citations": 22,
-      "year": 2014
-    },
-    {
       "title": "Processing of fruits and vegetables",
       "citations": 22,
       "year": 2022
     },
     {
-      "title": "Modeling and characterization of blended guava pomace and pulse powder based rice extrudates",
-      "citations": 21,
-      "year": 2012
+      "title": "Effect of Frying Time and Temperature on the Functional Properties of Carrot Pomace, Pulse Powder and Rice Flour–Based Extrudates",
+      "citations": 22,
+      "year": 2014
     },
     {
       "title": "Processing of oilseeds",
@@ -189,14 +184,19 @@
       "year": 2022
     },
     {
-      "title": "Effect of temperature and processing time on physico-chemical characteristics in hot water blanching of sweet corn kernels",
-      "citations": 20,
-      "year": 2021
+      "title": "Modeling and Characterization of Blended Guava Pomace and Pulse Powder Based Rice Extrudates",
+      "citations": 21,
+      "year": 2012
     },
     {
       "title": "Effect of ultrasonication on the properties of carnauba wax-based soybean oleogel",
-      "citations": 19,
+      "citations": 20,
       "year": 2024
+    },
+    {
+      "title": "Effect of temperature and processing time on physico-chemical characteristics in hot water blanching of sweet corn kernels",
+      "citations": 20,
+      "year": 2021
     },
     {
       "title": "Processing of cereals",
@@ -204,24 +204,19 @@
       "year": 2022
     },
     {
+      "title": "Formulations and quality characterization of low salt flat bread: Effects on functionality, rheological and sensory properties",
+      "citations": 17,
+      "year": 2021
+    },
+    {
       "title": "Modeling of physicochemical and functional parameters of pumpkin (Cucurbita pepo) powder using response surface methodology",
       "citations": 17,
       "year": 2017
     },
     {
-      "title": "Formulations and quality characterization of low salt flat bread: effects on functionality, rheological and sensory properties",
-      "citations": 16,
-      "year": 2021
-    },
-    {
-      "title": "Artificial intelligence innovations: inception of new horizons in food processing sector",
+      "title": "Artificial Intelligence Innovations: Inception of new horizons in food processing sector",
       "citations": 15,
       "year": 2023
-    },
-    {
-      "title": "Effect of packaging material on colour kinetics and biochemical parameters of custard apple powder during storage",
-      "citations": 15,
-      "year": 2018
     },
     {
       "title": "Fundamentals of conveyors",
@@ -229,14 +224,19 @@
       "year": 2022
     },
     {
+      "title": "Effect of packaging material on colour kinetics and biochemical parameters of custard apple powder during storage",
+      "citations": 15,
+      "year": 2018
+    },
+    {
+      "title": "AI-ML Applications in Agriculture and Food Processing",
+      "citations": 14,
+      "year": 2025
+    },
+    {
       "title": "Pre and post-harvest practices, processing and value addition of custard apple",
       "citations": 14,
       "year": 2016
-    },
-    {
-      "title": "AI-ML applications in agriculture and food processing",
-      "citations": 14,
-      "year": 2025
     },
     {
       "title": "Development of ready to reconstitute dehydrated traditional sweet corn halwa",
@@ -244,14 +244,14 @@
       "year": 2021
     },
     {
-      "title": "Effect of pretreatments on physical and thermal properties of bael (Aegle marmelos Correa) fruit pulp during storage",
+      "title": "Effect of Pretreatments on Physical and Thermal Properties of Bael (Aegle Marmelos Correa) Fruit Pulp During Storage",
       "citations": 13,
       "year": 2014
     },
     {
-      "title": "Effect of microwave heating on physico-chemical and thermal behavior of blended fat",
+      "title": "Machine Vision and Deep Learning in Meat Processing: Enhancing Precision, Safety, Efficiency, and Sustainability—A Comprehensive Survey",
       "citations": 11,
-      "year": 2015
+      "year": 2025
     },
     {
       "title": "Thin layer hot air drying of bael (Aegle marmelos) fruit pulp",
@@ -259,22 +259,27 @@
       "year": 2015
     },
     {
-      "title": "Machine vision and deep learning in meat processing: enhancing precision, safety, efficiency, and sustainability",
+      "title": "Effect of Microwave heating on physico-chemical and thermal behavior of blended fat.",
       "citations": 11,
-      "year": 2025
+      "year": 2015
     },
     {
-      "title": "Development of peanut and chickpea nut brittle (chikki) from the incorporation of sugar, jaggery and corn syrup",
+      "title": "A study on physical properties and drying characteristics of custard apple",
+      "citations": 10,
+      "year": 2015
+    },
+    {
+      "title": "Development of peanut and chickpea nut brittle (Chikki) from the incorporation of sugar, jaggery and corn syrup",
       "citations": 9,
       "year": 2017
     },
     {
-      "title": "Evaluation of physical properties of maize and pigeon pea seeds for seed metering mechanism",
+      "title": "Evaluation of physical properties of maize and pigeonpea seeds for seed metering mechanism",
       "citations": 8,
-      "year": 2024
+      "year": 2023
     },
     {
-      "title": "Development of ready-to-reconstitute carrot pomace blended sweet corn porridge",
+      "title": "Development of ready‐to‐reconstitute carrot pomace blended sweet corn porridge",
       "citations": 8,
       "year": 2023
     },
@@ -284,7 +289,12 @@
       "year": 2023
     },
     {
-      "title": "A review of different drying techniques of freshly harvested maize cobs",
+      "title": "Agro processing: scope and importance",
+      "citations": 8,
+      "year": 2022
+    },
+    {
+      "title": "A Review of Different Drying Technique of Freshly Harvested Maize Cobs",
       "citations": 8,
       "year": 2017
     },
@@ -294,19 +304,19 @@
       "year": 2022
     },
     {
+      "title": "Storage",
+      "citations": 7,
+      "year": 2022
+    },
+    {
       "title": "Mathematical modelling of hot air drying of water chestnut kernels",
       "citations": 7,
       "year": 2021
     },
     {
-      "title": "Agro-processing: scope and importance",
+      "title": "Studies on the performance of promising varieties of oat (Avena sativa L.) under different cutting regimes in mid hill conditions of Himachal Pradesh",
       "citations": 7,
-      "year": 2022
-    },
-    {
-      "title": "Storage",
-      "citations": 7,
-      "year": 2022
+      "year": 2019
     },
     {
       "title": "Artificial intelligence in food and nutrition science: a paradigm-centric review of computational frameworks and system-level integration",
@@ -319,29 +329,24 @@
       "year": 2025
     },
     {
-      "title": "Effect of solar radiation and full spectrum artificial sun light drying on the drying characteristics, ultra-structural and textural properties of white radish",
+      "title": "Effect of solar radiation and full spectrum artificial sun light drying on the drying characteristics, ultra-structural and textural properties of white radish (Raphanus …",
       "citations": 6,
       "year": 2024
     },
     {
-      "title": "Physicochemical characteristics of sweet corn kernels during microwave blanching",
+      "title": "Physico‐chemical characteristics of sweet corn kernels during microwave blanching",
       "citations": 6,
       "year": 2022
     },
     {
-      "title": "Physical and microstructural changes in carrot pomace based extrudates",
+      "title": "Physical and micro structural changes in carrot pomace-based extrudates",
       "citations": 6,
       "year": 2013
     },
     {
-      "title": "Mathematical modeling of thin layer drying of fresh green pea husk",
+      "title": "Mathematical modelling of thin layer drying of fresh green pea (Pisum sativum) husk",
       "citations": 6,
       "year": 2012
-    },
-    {
-      "title": "Effect of whey protein on sun dried protein enriched Kesar mango leather",
-      "citations": 5,
-      "year": 2021
     },
     {
       "title": "Engineering properties of foods",
@@ -349,14 +354,9 @@
       "year": 2022
     },
     {
-      "title": "Development and characterization of apple pomace and rice flour based extrudates",
-      "citations": 4,
-      "year": 2013
-    },
-    {
-      "title": "Development and characterization of extruded carrot pomace and rice flour based product",
-      "citations": 4,
-      "year": 2010
+      "title": "Effect of whey protein on sun dried protein enriched Kesar mango leather",
+      "citations": 5,
+      "year": 2021
     },
     {
       "title": "From detection to decision: applied AI and ML techniques in food quality monitoring and process optimization",
@@ -364,7 +364,7 @@
       "year": 2026
     },
     {
-      "title": "Design of material handling systems",
+      "title": "Design of Material Handling Systems",
       "citations": 4,
       "year": 2022
     },
@@ -374,17 +374,42 @@
       "year": 2022
     },
     {
-      "title": "Effect of drying on physico-chemical properties of protein fortified Kesar mango leather",
+      "title": "Development and characterization of apple pomace and rice flour based extrudates",
+      "citations": 4,
+      "year": 2014
+    },
+    {
+      "title": "Development and characterization of extruded product using carrot pomace and rice flour",
+      "citations": 4,
+      "year": 2010
+    },
+    {
+      "title": "Computer Vision in Agriculture: Object Detection, Recognition, and Image Segmentation Techniques and Advanced Image Analysis",
+      "citations": 3,
+      "year": 2025
+    },
+    {
+      "title": "Effect of drying on Physico-chemical properties of protein fortified kesar mango leather",
       "citations": 3,
       "year": 2024
     },
     {
-      "title": "Physicochemical, color, and sensory characteristics of edible oil-coated blanched sweet corn kernels",
+      "title": "Bio-Based Materials for Food Packaging",
+      "citations": 3,
+      "year": 2023
+    },
+    {
+      "title": "Physicochemical, color, and sensory characteristics of edible oil‐coated blanched sweet corn kernels",
       "citations": 3,
       "year": 2022
     },
     {
-      "title": "Development of protein-enriched gram flour steamed cake and characterization of processing parameters",
+      "title": "Cleaning and separation",
+      "citations": 3,
+      "year": 2022
+    },
+    {
+      "title": "Development of protein‐enriched gram flour steamed cake and characterization of processing parameters",
       "citations": 3,
       "year": 2022
     },
@@ -394,22 +419,22 @@
       "year": 2020
     },
     {
-      "title": "Optimization of parameters for ivy gourd juice based soft drink",
-      "citations": 3,
-      "year": 2016
-    },
-    {
-      "title": "Selection and characterization of sugar syrups for preparation of nut brittle (chikki)",
-      "citations": 3,
-      "year": 2016
-    },
-    {
       "title": "Optimization of weeding unit performance of manually operated cono-weeder using response surface methodology",
       "citations": 3,
       "year": 2016
     },
     {
-      "title": "Development of fortified guava pomace and rice flour based extrudates",
+      "title": "Optimization of Parameters for Ivy Gourd Juice based soft drink",
+      "citations": 3,
+      "year": 2016
+    },
+    {
+      "title": "Selection and Characterization of Sugar Syrups for Preparation of Nut Brittle (Chikki)",
+      "citations": 3,
+      "year": 2016
+    },
+    {
+      "title": "Development of Fortified Guava Pomace and Rice Flour based Extrudates",
       "citations": 3,
       "year": 2013
     },
@@ -419,32 +444,27 @@
       "year": 2013
     },
     {
-      "title": "Computer vision in agriculture: object detection, recognition, and image segmentation techniques and advanced image analysis",
-      "citations": 3,
-      "year": 2025
-    },
-    {
-      "title": "Bio-based materials for food packaging: a green and sustainable technology",
-      "citations": 3,
-      "year": 2023
-    },
-    {
-      "title": "Cleaning and separation",
-      "citations": 3,
-      "year": 2022
-    },
-    {
       "title": "Artificial intelligence-based modeling and quality evaluation of turmeric under full-spectrum artificial sunlight drying",
       "citations": 2,
       "year": 2026
     },
     {
-      "title": "Physicochemical characterization of steam blanched parijat (Nyctanthes arbor-tristis L.) leaves",
+      "title": "Novel agricultural techniques: an artificial intelligence and machine learning approach",
+      "citations": 2,
+      "year": 2026
+    },
+    {
+      "title": "Artificial Intelligence and Machine Learning in Agriculture: Novel Techniques, Implementation Strategies, and Application",
+      "citations": 2,
+      "year": 2025
+    },
+    {
+      "title": "Foam Mat Dried Tomato Pulp: Drying rate and Quantitative Characteristics",
       "citations": 2,
       "year": 2023
     },
     {
-      "title": "Foam mat dried tomato pulp: drying rate and quantitative characteristics",
+      "title": "Physicochemical characterization of steam blanched parijat (Nyctanthes arbor-tristis L.) leaves",
       "citations": 2,
       "year": 2023
     },
@@ -454,27 +474,27 @@
       "year": 2023
     },
     {
-      "title": "Novel agricultural techniques: an artificial intelligence and machine learning approach",
-      "citations": 2,
-      "year": 2026
-    },
-    {
-      "title": "Artificial intelligence and machine learning in agriculture: novel techniques, implementation strategies, and application",
-      "citations": 2,
-      "year": 2025
-    },
-    {
       "title": "Tubular heat exchangers in the food industry",
       "citations": 2,
       "year": 2023
     },
     {
-      "title": "Toxicological evaluation of the undesirable components in processed infant foods using artificial intelligence",
+      "title": "Utilization Pomace of Carrot",
+      "citations": 2,
+      "year": 2017
+    },
+    {
+      "title": "Toxicological Evaluation of the Undesirable Components in Processed Infant Foods Using Artificial Intelligence",
       "citations": 1,
       "year": 2026
     },
     {
-      "title": "Physicochemical characteristics of Parijat (Nyctanthes arbor-tristis L.) leaves during microwave blanching",
+      "title": "Nutraceutical Values and Processing Techniques of Gourds as Vegetables",
+      "citations": 1,
+      "year": 2026
+    },
+    {
+      "title": "Physicochemical characteristics of Parijat (Nyctanthes arbour-tristis L.) leaves during microwave blanching",
       "citations": 1,
       "year": 2025
     },
@@ -484,9 +504,219 @@
       "year": 2025
     },
     {
+      "title": "Processing of Cereals 10",
+      "citations": 1,
+      "year": 2022
+    },
+    {
+      "title": "Processing of oilseeds 12",
+      "citations": 1,
+      "year": 2022
+    },
+    {
       "title": "Nutritional and medicinal value of onion",
       "citations": 1,
       "year": 2012
+    },
+    {
+      "title": "Preparation, Optimization and Characterization of Ready-To-Eat Puree-Based Complementary Baby Food",
+      "citations": 0,
+      "year": 2026
+    },
+    {
+      "title": "AI-Enabled Multi-Omics Integration for Predictive Food Safety",
+      "citations": 0,
+      "year": 2026
+    },
+    {
+      "title": "AI-Driven Advances in Personalized Nutrition through Optimization in Food Manufacturing",
+      "citations": 0,
+      "year": 2026
+    },
+    {
+      "title": "Valorization of carrot pomace using a novel noodle-shaped drying technique: Impacts on drying kinetics, physicochemical properties, and shelf-life extension",
+      "citations": 0,
+      "year": 2026
+    },
+    {
+      "title": "Apple Gourd (Praecitrullus fistulosus)",
+      "citations": 0,
+      "year": 2026
+    },
+    {
+      "title": "Gourds",
+      "citations": 0,
+      "year": 2026
+    },
+    {
+      "title": "Pointed Gourd (Trichosanthes dioica Roxb.)",
+      "citations": 0,
+      "year": 2026
+    },
+    {
+      "title": "Spine Gourd (Momordica dioica Roxb.)",
+      "citations": 0,
+      "year": 2026
+    },
+    {
+      "title": "Snake Gourd (Trichosanthes cucumerina L.)",
+      "citations": 0,
+      "year": 2026
+    },
+    {
+      "title": "Bottle Gourd (Lagenaria siceraria)",
+      "citations": 0,
+      "year": 2026
+    },
+    {
+      "title": "Ridge Gourd (Luffa acutangula) and Sponge Gourd (Luffa aegyptiaca)",
+      "citations": 0,
+      "year": 2026
+    },
+    {
+      "title": "Bitter Gourd (Momordica charantia L.)",
+      "citations": 0,
+      "year": 2026
+    },
+    {
+      "title": "Ash Gourd (Benincasa hispida)",
+      "citations": 0,
+      "year": 2026
+    },
+    {
+      "title": "Ivy Gourd (Coccinia grandis)",
+      "citations": 0,
+      "year": 2026
+    },
+    {
+      "title": "Pulsed Electric Field Processing",
+      "citations": 0,
+      "year": 2026
+    },
+    {
+      "title": "Ozone Processing of Foods",
+      "citations": 0,
+      "year": 2026
+    },
+    {
+      "title": "Preservatives and antioxidants: innovative solutions for shelf-life extension",
+      "citations": 0,
+      "year": 2026
+    },
+    {
+      "title": "Evaluation of packaging materials for preserving post-harvest quality of spinach under ambient storage in middle Gujarat",
+      "citations": 0,
+      "year": 2025
+    },
+    {
+      "title": "Pressurized Fluid-Assisted Extraction of Essential Oil from Food By-Products",
+      "citations": 0,
+      "year": 2025
+    },
+    {
+      "title": "Mapping the Global Research Trends of Renewable Energy -Biogas from Animal Dung: A Bibliometric Critical Research Analysis",
+      "citations": 0,
+      "year": 2025
+    },
+    {
+      "title": "Enhancing Drying Kinetics Prediction: A Comparative Analysis of Random Forest and Linear Regression Models for Carrot Pomace",
+      "citations": 0,
+      "year": 2025
+    },
+    {
+      "title": "Development, characterization and physicochemical evaluation of tomato-fortified khaman",
+      "citations": 0,
+      "year": 2025
+    },
+    {
+      "title": "Apparatus and method for measuring angle of repose",
+      "citations": 0,
+      "year": 2023
+    },
+    {
+      "title": "Mathematical modelling and standardization of technology for the production of bael fruit powder",
+      "citations": 0,
+      "year": 2023
+    },
+    {
+      "title": "Evaluation of Quality of Instant Khaman Mix",
+      "citations": 0,
+      "year": 2023
+    },
+    {
+      "title": "Effect of drying temperature and slice thickness on characteristics of beetroot (Beta vulgaris L.)",
+      "citations": 0,
+      "year": 2022
+    },
+    {
+      "title": "The vital role of blanching as a pretreatment in sweet corn kernels processing",
+      "citations": 0,
+      "year": 2022
+    },
+    {
+      "title": "Rajesh Kumar Vishwakarma, Navneet Kumar, Kalyani Sharma, Yogesh Kumar, and Chandrasen Kumar",
+      "citations": 0,
+      "year": 2022
+    },
+    {
+      "title": "Foam mat drying: A futuristic technological approach for the preparation of delicious custard apple powder",
+      "citations": 0,
+      "year": 2022
+    },
+    {
+      "title": "Ready to Reconstitute and Instant Mix of Indian Traditional Food Products",
+      "citations": 0,
+      "year": 2022
+    },
+    {
+      "title": "Ready to Reconstitute Product from an Indian Traditional Delicacy",
+      "citations": 0,
+      "year": 2022
+    },
+    {
+      "title": "Wood-apple: A source of nutrition and flavour enhancer",
+      "citations": 0,
+      "year": 2021
+    },
+    {
+      "title": "Food Process Industries: Island of Automation in Agriculture sector",
+      "citations": 0,
+      "year": 2019
+    },
+    {
+      "title": "Processing and Value Addition of Custard Apple",
+      "citations": 0,
+      "year": 2019
+    },
+    {
+      "title": "Performance Evaluation of Multi-Purpose Mixed-Mode Cabinet Solar Food Processor (MCSFP)",
+      "citations": 0,
+      "year": 2017
+    },
+    {
+      "title": "Thin layer hot air drying of bael (Aegle marmelos) fruit pulp",
+      "citations": 0,
+      "year": 2015
+    },
+    {
+      "title": "Optimization and thermal kinetics of Manufacturing method of paneer (soft cheese) from the incorporation of okra gum",
+      "citations": 0,
+      "year": 2013
+    },
+    {
+      "title": "Development and characterization of extruded product of carrot pomace pulse powder and rice flour",
+      "citations": 0,
+      "year": 2011
+    },
+    {
+      "title": "Agricultural Engineering",
+      "citations": 0,
+      "year": 2011
+    },
+    {
+      "title": "Processing of Fruits and Vegetables 13",
+      "citations": 0,
+      "year": null
     }
   ]
 }
