@@ -1,12 +1,12 @@
 {
   "source": "https://scholar.google.com/citations?user=1Ws3KygAAAAJ",
-  "updated": "2026-11-28T20:49:51Z",
-  "citations": 2089,
+  "updated": "2026-12-04T03:52:19Z",
+  "citations": 2103,
   "h_index": 21,
   "i10_index": 39,
   "recent": {
     "label": "Since 2021",
-    "citations": 1487,
+    "citations": 1503,
     "h_index": 20,
     "i10_index": 32
   },
@@ -25,7 +25,7 @@
     },
     {
       "year": 2015,
-      "citations": 53
+      "citations": 54
     },
     {
       "year": 2016,
@@ -37,7 +37,7 @@
     },
     {
       "year": 2018,
-      "citations": 82
+      "citations": 81
     },
     {
       "year": 2019,
@@ -45,11 +45,11 @@
     },
     {
       "year": 2020,
-      "citations": 109
+      "citations": 107
     },
     {
       "year": 2021,
-      "citations": 113
+      "citations": 114
     },
     {
       "year": 2022,
@@ -57,7 +57,7 @@
     },
     {
       "year": 2023,
-      "citations": 166
+      "citations": 164
     },
     {
       "year": 2024,
@@ -65,11 +65,11 @@
     },
     {
       "year": 2025,
-      "citations": 349
+      "citations": 346
     },
     {
       "year": 2026,
-      "citations": 492
+      "citations": 510
     }
   ],
   "papers": [
@@ -85,7 +85,7 @@
     },
     {
       "title": "Artificial Intelligence in Personalized Nutrition and Food Manufacturing: A Comprehensive Review of Methods, Applications, and Future Directions",
-      "citations": 189,
+      "citations": 194,
       "year": 2025
     },
     {
@@ -95,12 +95,12 @@
     },
     {
       "title": "The effect of inulin as a fat replacer on the quality of low-fat ice cream",
-      "citations": 104,
+      "citations": 105,
       "year": 2014
     },
     {
       "title": "Utilization of fruit seed based bioactive compounds for formulating the nutraceuticals and functional food: A Review",
-      "citations": 90,
+      "citations": 91,
       "year": 2022
     },
     {
@@ -115,17 +115,17 @@
     },
     {
       "title": "Effect of air velocity on kinetics of thin layer carrot pomace drying",
-      "citations": 75,
+      "citations": 76,
       "year": 2011
     },
     {
       "title": "Cucumber (Cucumis Sativus L.)",
-      "citations": 73,
+      "citations": 75,
       "year": 2026
     },
     {
       "title": "Process kinetics on physico-chemical and peroxidase activity for different blanching methods of sweet corn",
-      "citations": 67,
+      "citations": 68,
       "year": 2018
     },
     {
@@ -145,7 +145,7 @@
     },
     {
       "title": "Foaming properties of custard apple pulp and mathematical modelling of foam mat drying",
-      "citations": 26,
+      "citations": 27,
       "year": 2020
     },
     {
@@ -155,7 +155,7 @@
     },
     {
       "title": "Agro-Processing and Food Engineering",
-      "citations": 24,
+      "citations": 25,
       "year": 2022
     },
     {
@@ -250,7 +250,7 @@
     },
     {
       "title": "Machine Vision and Deep Learning in Meat Processing: Enhancing Precision, Safety, Efficiency, and Sustainability—A Comprehensive Survey",
-      "citations": 11,
+      "citations": 12,
       "year": 2025
     },
     {
@@ -289,6 +289,11 @@
       "year": 2023
     },
     {
+      "title": "Storage",
+      "citations": 8,
+      "year": 2022
+    },
+    {
       "title": "Agro processing: scope and importance",
       "citations": 8,
       "year": 2022
@@ -299,12 +304,12 @@
       "year": 2017
     },
     {
-      "title": "Mathematical modelling and characterization of drying of pre-treated sweet corn (Zea mays L.) kernels",
+      "title": "Effect of solar radiation and full spectrum artificial sun light drying on the drying characteristics, ultra-structural and textural properties of white radish (Raphanus …",
       "citations": 7,
-      "year": 2022
+      "year": 2024
     },
     {
-      "title": "Storage",
+      "title": "Mathematical modelling and characterization of drying of pre-treated sweet corn (Zea mays L.) kernels",
       "citations": 7,
       "year": 2022
     },
@@ -312,11 +317,6 @@
       "title": "Mathematical modelling of hot air drying of water chestnut kernels",
       "citations": 7,
       "year": 2021
-    },
-    {
-      "title": "Studies on the performance of promising varieties of oat (Avena sativa L.) under different cutting regimes in mid hill conditions of Himachal Pradesh",
-      "citations": 7,
-      "year": 2019
     },
     {
       "title": "Artificial intelligence in food and nutrition science: a paradigm-centric review of computational frameworks and system-level integration",
@@ -327,11 +327,6 @@
       "title": "Drying characteristics of thin layer hot air drying for preparation of ready-to-reconstitute protein enriched spongy snack (khaman)",
       "citations": 6,
       "year": 2025
-    },
-    {
-      "title": "Effect of solar radiation and full spectrum artificial sun light drying on the drying characteristics, ultra-structural and textural properties of white radish (Raphanus …",
-      "citations": 6,
-      "year": 2024
     },
     {
       "title": "Physico‐chemical characteristics of sweet corn kernels during microwave blanching",
@@ -384,6 +379,11 @@
       "year": 2010
     },
     {
+      "title": "Artificial intelligence-based modeling and quality evaluation of turmeric under full-spectrum artificial sunlight drying",
+      "citations": 3,
+      "year": 2026
+    },
+    {
       "title": "Computer Vision in Agriculture: Object Detection, Recognition, and Image Segmentation Techniques and Advanced Image Analysis",
       "citations": 3,
       "year": 2025
@@ -395,6 +395,11 @@
     },
     {
       "title": "Bio-Based Materials for Food Packaging",
+      "citations": 3,
+      "year": 2023
+    },
+    {
+      "title": "Tubular heat exchangers in the food industry",
       "citations": 3,
       "year": 2023
     },
@@ -444,11 +449,6 @@
       "year": 2013
     },
     {
-      "title": "Artificial intelligence-based modeling and quality evaluation of turmeric under full-spectrum artificial sunlight drying",
-      "citations": 2,
-      "year": 2026
-    },
-    {
       "title": "Novel agricultural techniques: an artificial intelligence and machine learning approach",
       "citations": 2,
       "year": 2026
@@ -474,11 +474,6 @@
       "year": 2023
     },
     {
-      "title": "Tubular heat exchangers in the food industry",
-      "citations": 2,
-      "year": 2023
-    },
-    {
       "title": "Utilization Pomace of Carrot",
       "citations": 2,
       "year": 2017
@@ -489,7 +484,17 @@
       "year": 2026
     },
     {
+      "title": "Valorization of carrot pomace using a novel noodle-shaped drying technique: Impacts on drying kinetics, physicochemical properties, and shelf-life extension",
+      "citations": 1,
+      "year": 2026
+    },
+    {
       "title": "Nutraceutical Values and Processing Techniques of Gourds as Vegetables",
+      "citations": 1,
+      "year": 2026
+    },
+    {
+      "title": "Ozone Processing of Foods",
       "citations": 1,
       "year": 2026
     },
@@ -502,6 +507,11 @@
       "title": "Effects of blanching parameters and partial drying on the physicochemical properties of sweet potato slices",
       "citations": 1,
       "year": 2025
+    },
+    {
+      "title": "Mathematical modelling and standardization of technology for the production of bael fruit powder",
+      "citations": 1,
+      "year": 2023
     },
     {
       "title": "Processing of Cereals 10",
@@ -530,11 +540,6 @@
     },
     {
       "title": "AI-Driven Advances in Personalized Nutrition through Optimization in Food Manufacturing",
-      "citations": 0,
-      "year": 2026
-    },
-    {
-      "title": "Valorization of carrot pomace using a novel noodle-shaped drying technique: Impacts on drying kinetics, physicochemical properties, and shelf-life extension",
       "citations": 0,
       "year": 2026
     },
@@ -594,11 +599,6 @@
       "year": 2026
     },
     {
-      "title": "Ozone Processing of Foods",
-      "citations": 0,
-      "year": 2026
-    },
-    {
       "title": "Preservatives and antioxidants: innovative solutions for shelf-life extension",
       "citations": 0,
       "year": 2026
@@ -630,11 +630,6 @@
     },
     {
       "title": "Apparatus and method for measuring angle of repose",
-      "citations": 0,
-      "year": 2023
-    },
-    {
-      "title": "Mathematical modelling and standardization of technology for the production of bael fruit powder",
       "citations": 0,
       "year": 2023
     },
