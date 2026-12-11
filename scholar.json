@@ -1,12 +1,12 @@
 {
   "source": "https://scholar.google.com/citations?user=1Ws3KygAAAAJ",
-  "updated": "2026-12-04T03:52:19Z",
-  "citations": 2103,
+  "updated": "2026-12-11T04:00:28Z",
+  "citations": 2112,
   "h_index": 21,
   "i10_index": 39,
   "recent": {
     "label": "Since 2021",
-    "citations": 1503,
+    "citations": 1512,
     "h_index": 20,
     "i10_index": 32
   },
@@ -25,7 +25,7 @@
     },
     {
       "year": 2015,
-      "citations": 54
+      "citations": 53
     },
     {
       "year": 2016,
@@ -37,7 +37,7 @@
     },
     {
       "year": 2018,
-      "citations": 81
+      "citations": 83
     },
     {
       "year": 2019,
@@ -69,7 +69,7 @@
     },
     {
       "year": 2026,
-      "citations": 510
+      "citations": 518
     }
   ],
   "papers": [
@@ -85,7 +85,7 @@
     },
     {
       "title": "Artificial Intelligence in Personalized Nutrition and Food Manufacturing: A Comprehensive Review of Methods, Applications, and Future Directions",
-      "citations": 194,
+      "citations": 200,
       "year": 2025
     },
     {
@@ -95,7 +95,7 @@
     },
     {
       "title": "The effect of inulin as a fat replacer on the quality of low-fat ice cream",
-      "citations": 105,
+      "citations": 106,
       "year": 2014
     },
     {
@@ -120,12 +120,12 @@
     },
     {
       "title": "Cucumber (Cucumis Sativus L.)",
-      "citations": 75,
+      "citations": 74,
       "year": 2026
     },
     {
       "title": "Process kinetics on physico-chemical and peroxidase activity for different blanching methods of sweet corn",
-      "citations": 68,
+      "citations": 69,
       "year": 2018
     },
     {
@@ -214,6 +214,11 @@
       "year": 2017
     },
     {
+      "title": "AI-ML Applications in Agriculture and Food Processing",
+      "citations": 15,
+      "year": 2025
+    },
+    {
       "title": "Artificial Intelligence Innovations: Inception of new horizons in food processing sector",
       "citations": 15,
       "year": 2023
@@ -227,11 +232,6 @@
       "title": "Effect of packaging material on colour kinetics and biochemical parameters of custard apple powder during storage",
       "citations": 15,
       "year": 2018
-    },
-    {
-      "title": "AI-ML Applications in Agriculture and Food Processing",
-      "citations": 14,
-      "year": 2025
     },
     {
       "title": "Pre and post-harvest practices, processing and value addition of custard apple",
@@ -274,6 +274,11 @@
       "year": 2017
     },
     {
+      "title": "Effect of solar radiation and full spectrum artificial sun light drying on the drying characteristics, ultra-structural and textural properties of white radish (Raphanus …",
+      "citations": 8,
+      "year": 2024
+    },
+    {
       "title": "Evaluation of physical properties of maize and pigeonpea seeds for seed metering mechanism",
       "citations": 8,
       "year": 2023
@@ -302,11 +307,6 @@
       "title": "A Review of Different Drying Technique of Freshly Harvested Maize Cobs",
       "citations": 8,
       "year": 2017
-    },
-    {
-      "title": "Effect of solar radiation and full spectrum artificial sun light drying on the drying characteristics, ultra-structural and textural properties of white radish (Raphanus …",
-      "citations": 7,
-      "year": 2024
     },
     {
       "title": "Mathematical modelling and characterization of drying of pre-treated sweet corn (Zea mays L.) kernels",
