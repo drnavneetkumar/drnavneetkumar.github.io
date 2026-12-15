@@ -1,12 +1,12 @@
 {
   "source": "https://scholar.google.com/citations?user=1Ws3KygAAAAJ",
-  "updated": "2026-12-11T04:00:28Z",
-  "citations": 2112,
+  "updated": "2026-12-15T03:59:05Z",
+  "citations": 2120,
   "h_index": 21,
   "i10_index": 39,
   "recent": {
     "label": "Since 2021",
-    "citations": 1512,
+    "citations": 1519,
     "h_index": 20,
     "i10_index": 32
   },
@@ -41,7 +41,7 @@
     },
     {
       "year": 2019,
-      "citations": 106
+      "citations": 107
     },
     {
       "year": 2020,
@@ -49,15 +49,15 @@
     },
     {
       "year": 2021,
-      "citations": 114
+      "citations": 115
     },
     {
       "year": 2022,
-      "citations": 128
+      "citations": 127
     },
     {
       "year": 2023,
-      "citations": 164
+      "citations": 165
     },
     {
       "year": 2024,
@@ -65,11 +65,11 @@
     },
     {
       "year": 2025,
-      "citations": 346
+      "citations": 347
     },
     {
       "year": 2026,
-      "citations": 518
+      "citations": 523
     }
   ],
   "papers": [
@@ -79,18 +79,18 @@
       "year": 2012
     },
     {
+      "title": "Artificial Intelligence in Personalized Nutrition and Food Manufacturing: A Comprehensive Review of Methods, Applications, and Future Directions",
+      "citations": 203,
+      "year": 2025
+    },
+    {
       "title": "Development and characterization of extruded product of carrot pomace, rice flour and pulse powder",
       "citations": 202,
       "year": 2010
     },
     {
-      "title": "Artificial Intelligence in Personalized Nutrition and Food Manufacturing: A Comprehensive Review of Methods, Applications, and Future Directions",
-      "citations": 200,
-      "year": 2025
-    },
-    {
       "title": "AI-Driven Transformation in Food Manufacturing: A Pathway to Sustainable Efficiency and Quality Assurance",
-      "citations": 140,
+      "citations": 142,
       "year": 2025
     },
     {
@@ -120,7 +120,7 @@
     },
     {
       "title": "Cucumber (Cucumis Sativus L.)",
-      "citations": 74,
+      "citations": 75,
       "year": 2026
     },
     {
@@ -145,7 +145,7 @@
     },
     {
       "title": "Foaming properties of custard apple pulp and mathematical modelling of foam mat drying",
-      "citations": 27,
+      "citations": 28,
       "year": 2020
     },
     {
@@ -309,6 +309,11 @@
       "year": 2017
     },
     {
+      "title": "Drying characteristics of thin layer hot air drying for preparation of ready-to-reconstitute protein enriched spongy snack (khaman)",
+      "citations": 7,
+      "year": 2025
+    },
+    {
       "title": "Mathematical modelling and characterization of drying of pre-treated sweet corn (Zea mays L.) kernels",
       "citations": 7,
       "year": 2022
@@ -322,11 +327,6 @@
       "title": "Artificial intelligence in food and nutrition science: a paradigm-centric review of computational frameworks and system-level integration",
       "citations": 6,
       "year": 2026
-    },
-    {
-      "title": "Drying characteristics of thin layer hot air drying for preparation of ready-to-reconstitute protein enriched spongy snack (khaman)",
-      "citations": 6,
-      "year": 2025
     },
     {
       "title": "Physico‐chemical characteristics of sweet corn kernels during microwave blanching",
