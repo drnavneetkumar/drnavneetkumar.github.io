@@ -1,12 +1,12 @@
 {
   "source": "https://scholar.google.com/citations?user=1Ws3KygAAAAJ",
-  "updated": "2026-12-15T03:59:05Z",
-  "citations": 2120,
-  "h_index": 21,
+  "updated": "2026-12-23T03:10:43Z",
+  "citations": 2142,
+  "h_index": 22,
   "i10_index": 39,
   "recent": {
     "label": "Since 2021",
-    "citations": 1519,
+    "citations": 1537,
     "h_index": 20,
     "i10_index": 32
   },
@@ -17,7 +17,7 @@
     },
     {
       "year": 2013,
-      "citations": 32
+      "citations": 33
     },
     {
       "year": 2014,
@@ -49,7 +49,7 @@
     },
     {
       "year": 2021,
-      "citations": 115
+      "citations": 116
     },
     {
       "year": 2022,
@@ -57,30 +57,30 @@
     },
     {
       "year": 2023,
-      "citations": 165
+      "citations": 166
     },
     {
       "year": 2024,
-      "citations": 217
+      "citations": 218
     },
     {
       "year": 2025,
-      "citations": 347
+      "citations": 345
     },
     {
       "year": 2026,
-      "citations": 523
+      "citations": 536
     }
   ],
   "papers": [
     {
       "title": "Mathematical modelling of thin layer hot air drying of carrot pomace/Navneet K., Sarkar BC, Sharma HK",
-      "citations": 234,
+      "citations": 237,
       "year": 2012
     },
     {
       "title": "Artificial Intelligence in Personalized Nutrition and Food Manufacturing: A Comprehensive Review of Methods, Applications, and Future Directions",
-      "citations": 203,
+      "citations": 207,
       "year": 2025
     },
     {
@@ -90,12 +90,12 @@
     },
     {
       "title": "AI-Driven Transformation in Food Manufacturing: A Pathway to Sustainable Efficiency and Quality Assurance",
-      "citations": 142,
+      "citations": 145,
       "year": 2025
     },
     {
       "title": "The effect of inulin as a fat replacer on the quality of low-fat ice cream",
-      "citations": 106,
+      "citations": 107,
       "year": 2014
     },
     {
@@ -104,14 +104,19 @@
       "year": 2022
     },
     {
+      "title": "Development of carrot pomace and wheat flour based cookies",
+      "citations": 89,
+      "year": 2011
+    },
+    {
       "title": "Effect of Extrusion Temperature on the Microstructure, Textural and Functional Attributes of Carrot Pomace‐Based Extrudates",
       "citations": 88,
       "year": 2012
     },
     {
-      "title": "Development of carrot pomace and wheat flour based cookies",
-      "citations": 88,
-      "year": 2011
+      "title": "Cucumber (Cucumis Sativus L.)",
+      "citations": 76,
+      "year": 2026
     },
     {
       "title": "Effect of air velocity on kinetics of thin layer carrot pomace drying",
@@ -119,18 +124,13 @@
       "year": 2011
     },
     {
-      "title": "Cucumber (Cucumis Sativus L.)",
-      "citations": 75,
-      "year": 2026
-    },
-    {
       "title": "Process kinetics on physico-chemical and peroxidase activity for different blanching methods of sweet corn",
-      "citations": 69,
+      "citations": 70,
       "year": 2018
     },
     {
       "title": "Colour kinetics and storage characteristics of carrot, pulse and rice by‐product based extrudates",
-      "citations": 36,
+      "citations": 37,
       "year": 2012
     },
     {
@@ -139,14 +139,14 @@
       "year": 2020
     },
     {
+      "title": "Foaming properties of custard apple pulp and mathematical modelling of foam mat drying",
+      "citations": 29,
+      "year": 2020
+    },
+    {
       "title": "Development of vitamin and dietary fibre enriched carrot pomace and wheat flour based buns",
       "citations": 29,
       "year": 2012
-    },
-    {
-      "title": "Foaming properties of custard apple pulp and mathematical modelling of foam mat drying",
-      "citations": 28,
-      "year": 2020
     },
     {
       "title": "Utilization of carrot pomace",
@@ -165,11 +165,16 @@
     },
     {
       "title": "Semi-empirical mathematical modeling, energy and exergy analysis, and textural characteristics of convectively dried plantain banana slices",
-      "citations": 22,
+      "citations": 23,
       "year": 2022
     },
     {
       "title": "Processing of fruits and vegetables",
+      "citations": 22,
+      "year": 2022
+    },
+    {
+      "title": "Processing of oilseeds",
       "citations": 22,
       "year": 2022
     },
@@ -179,13 +184,8 @@
       "year": 2014
     },
     {
-      "title": "Processing of oilseeds",
-      "citations": 21,
-      "year": 2022
-    },
-    {
       "title": "Modeling and Characterization of Blended Guava Pomace and Pulse Powder Based Rice Extrudates",
-      "citations": 21,
+      "citations": 22,
       "year": 2012
     },
     {
@@ -194,14 +194,14 @@
       "year": 2024
     },
     {
+      "title": "Processing of cereals",
+      "citations": 20,
+      "year": 2022
+    },
+    {
       "title": "Effect of temperature and processing time on physico-chemical characteristics in hot water blanching of sweet corn kernels",
       "citations": 20,
       "year": 2021
-    },
-    {
-      "title": "Processing of cereals",
-      "citations": 19,
-      "year": 2022
     },
     {
       "title": "Formulations and quality characterization of low salt flat bread: Effects on functionality, rheological and sensory properties",
@@ -309,6 +309,11 @@
       "year": 2017
     },
     {
+      "title": "Artificial intelligence in food and nutrition science: a paradigm-centric review of computational frameworks and system-level integration",
+      "citations": 7,
+      "year": 2026
+    },
+    {
       "title": "Drying characteristics of thin layer hot air drying for preparation of ready-to-reconstitute protein enriched spongy snack (khaman)",
       "citations": 7,
       "year": 2025
@@ -322,11 +327,6 @@
       "title": "Mathematical modelling of hot air drying of water chestnut kernels",
       "citations": 7,
       "year": 2021
-    },
-    {
-      "title": "Artificial intelligence in food and nutrition science: a paradigm-centric review of computational frameworks and system-level integration",
-      "citations": 6,
-      "year": 2026
     },
     {
       "title": "Physico‐chemical characteristics of sweet corn kernels during microwave blanching",
@@ -357,6 +357,11 @@
       "title": "From detection to decision: applied AI and ML techniques in food quality monitoring and process optimization",
       "citations": 4,
       "year": 2026
+    },
+    {
+      "title": "Cleaning and separation",
+      "citations": 4,
+      "year": 2022
     },
     {
       "title": "Design of Material Handling Systems",
@@ -405,11 +410,6 @@
     },
     {
       "title": "Physicochemical, color, and sensory characteristics of edible oil‐coated blanched sweet corn kernels",
-      "citations": 3,
-      "year": 2022
-    },
-    {
-      "title": "Cleaning and separation",
       "citations": 3,
       "year": 2022
     },
