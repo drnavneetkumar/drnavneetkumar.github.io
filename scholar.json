@@ -1,12 +1,12 @@
 {
   "source": "https://scholar.google.com/citations?user=1Ws3KygAAAAJ",
-  "updated": "2026-12-24T03:12:29Z",
-  "citations": 2143,
+  "updated": "2027-01-01T09:57:22Z",
+  "citations": 2164,
   "h_index": 22,
   "i10_index": 39,
   "recent": {
     "label": "Since 2021",
-    "citations": 1538,
+    "citations": 1557,
     "h_index": 20,
     "i10_index": 32
   },
@@ -37,7 +37,7 @@
     },
     {
       "year": 2018,
-      "citations": 83
+      "citations": 82
     },
     {
       "year": 2019,
@@ -45,7 +45,7 @@
     },
     {
       "year": 2020,
-      "citations": 107
+      "citations": 108
     },
     {
       "year": 2021,
@@ -61,41 +61,41 @@
     },
     {
       "year": 2024,
-      "citations": 218
+      "citations": 221
     },
     {
       "year": 2025,
-      "citations": 345
+      "citations": 347
     },
     {
       "year": 2026,
-      "citations": 537
+      "citations": 547
     }
   ],
   "papers": [
     {
       "title": "Mathematical modelling of thin layer hot air drying of carrot pomace/Navneet K., Sarkar BC, Sharma HK",
-      "citations": 237,
+      "citations": 238,
       "year": 2012
     },
     {
       "title": "Artificial Intelligence in Personalized Nutrition and Food Manufacturing: A Comprehensive Review of Methods, Applications, and Future Directions",
-      "citations": 207,
+      "citations": 215,
       "year": 2025
     },
     {
       "title": "Development and characterization of extruded product of carrot pomace, rice flour and pulse powder",
-      "citations": 202,
+      "citations": 203,
       "year": 2010
     },
     {
       "title": "AI-Driven Transformation in Food Manufacturing: A Pathway to Sustainable Efficiency and Quality Assurance",
-      "citations": 146,
+      "citations": 149,
       "year": 2025
     },
     {
       "title": "The effect of inulin as a fat replacer on the quality of low-fat ice cream",
-      "citations": 107,
+      "citations": 108,
       "year": 2014
     },
     {
@@ -105,7 +105,7 @@
     },
     {
       "title": "Development of carrot pomace and wheat flour based cookies",
-      "citations": 89,
+      "citations": 90,
       "year": 2011
     },
     {
@@ -115,7 +115,7 @@
     },
     {
       "title": "Cucumber (Cucumis Sativus L.)",
-      "citations": 76,
+      "citations": 77,
       "year": 2026
     },
     {
@@ -135,7 +135,7 @@
     },
     {
       "title": "Storage stability and characterization of biochemical, rehydration and colour characteristics of dehydrated sweet corn kernels",
-      "citations": 30,
+      "citations": 31,
       "year": 2020
     },
     {
@@ -160,7 +160,7 @@
     },
     {
       "title": "Rehydration modeling and characterization of dehydrated sweet corn",
-      "citations": 23,
+      "citations": 24,
       "year": 2023
     },
     {
@@ -170,7 +170,7 @@
     },
     {
       "title": "Processing of fruits and vegetables",
-      "citations": 22,
+      "citations": 23,
       "year": 2022
     },
     {
@@ -205,7 +205,7 @@
     },
     {
       "title": "Formulations and quality characterization of low salt flat bread: Effects on functionality, rheological and sensory properties",
-      "citations": 17,
+      "citations": 18,
       "year": 2021
     },
     {
@@ -274,6 +274,11 @@
       "year": 2017
     },
     {
+      "title": "Artificial intelligence in food and nutrition science: a paradigm-centric review of computational frameworks and system-level integration",
+      "citations": 8,
+      "year": 2026
+    },
+    {
       "title": "Effect of solar radiation and full spectrum artificial sun light drying on the drying characteristics, ultra-structural and textural properties of white radish (Raphanus …",
       "citations": 8,
       "year": 2024
@@ -307,11 +312,6 @@
       "title": "A Review of Different Drying Technique of Freshly Harvested Maize Cobs",
       "citations": 8,
       "year": 2017
-    },
-    {
-      "title": "Artificial intelligence in food and nutrition science: a paradigm-centric review of computational frameworks and system-level integration",
-      "citations": 7,
-      "year": 2026
     },
     {
       "title": "Drying characteristics of thin layer hot air drying for preparation of ready-to-reconstitute protein enriched spongy snack (khaman)",
